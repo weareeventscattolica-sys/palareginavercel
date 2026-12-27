@@ -1,15 +1,11 @@
 {
   "eventi": [
     {
-      "titolo": "Esempio evento",
-      "data": "2027-01-15",
-      "ora": "20:30",
       "categoria": "Sport",
-      "descrizione": "Modifica o cancella questo evento dal pannello admin.",
-      "foto": "",
-      "mostra_pulsante": false,
-      "testo_pulsante": "Biglietti",
-      "link_biglietti": ""
+      "mostra_pulsante": true,
+      "titolo": "prova",
+      "data": "2026-12-27",
+      "foto": "/assets/img/eventi/logo-cattolica-academy.png.jpg"
     }
   ]
 }
