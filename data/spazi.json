@@ -1,0 +1,58 @@
+{
+ "schede": [
+  {
+   "titolo": "Area di gioco",
+   "testo": "Campo ribassato con pavimentazione sportiva in legno chiaro, tracciature da pallacanestro e rete da pallavolo trasversale con pali blu. La superficie dell’area di gioco è di circa 614 m², con altezza libera di 9 metri e copertura a volta con travi lignee.",
+   "punti": "Basket e pallavolo\nCampo a quota −2,22 m\nCanestri alle due estremità\nDistribuzione perimetrale e parapetto curvo",
+   "mostra": true
+  },
+  {
+   "titolo": "Tribune",
+   "testo": "Due tribune si sviluppano sui lati lunghi del campo, a nord e a sud, con circa sei-sette file di gradinate e vista diretta sull’area di gioco. Alle spalle si aprono ampie vetrate con colonne cilindriche che portano luce naturale nella sala.",
+   "punti": "Tribuna nord\nTribuna sud\nGradinate sui lati lunghi\nVetrate e colonne alle spalle",
+   "mostra": true
+  },
+  {
+   "titolo": "Foyer e zona bar",
+   "testo": "Il grande foyer ovale di circa 503 m² accoglie il pubblico all’ingresso. Facciata curva vetrata, colonne con svasatura a imbuto, soffitto scuro tipo “nuvola”, gradoni larghi interni e area ristoro/zona bar con sedute creano uno spazio luminoso e flessibile per accoglienza, attesa e incontri.",
+   "punti": "Ingresso pubblico e rampa di accesso\nArea ristoro / zona bar\nGradoni larghi e sedute\nVista verso il campo",
+   "mostra": true
+  },
+  {
+   "titolo": "Ingresso atleti e personale sportivo",
+   "testo": "L’accesso dedicato ad atleti e personale sportivo conduce al livello seminterrato, dove un ampio ingresso di circa 148 m² distribuisce verso spogliatoi e locali di servizio. Da qui i percorsi collegano direttamente la distribuzione e l’area di gioco.",
+   "punti": "Accesso separato per atleti e staff\nAmpio spazio di distribuzione\nCollegamento a spogliatoi e campo\nPanche e attaccapanni nell’area di attesa",
+   "mostra": true
+  },
+  {
+   "titolo": "Spogliatoi",
+   "testo": "Gli spogliatoi principali A e B, di circa 28 m² ciascuno, si trovano al seminterrato insieme agli spogliatoi arbitri, docce, antibagni e servizi igienici. Al piano primo sono presenti ulteriori spogliatoi C e D, di circa 32 m² ciascuno, con ripostigli, antibagni, docce e WC.",
+   "punti": "Spogliatoi A e B al seminterrato\nSpogliatoi arbitri A e B\nSpogliatoi C e D al piano primo\nDocce, antibagni e servizi igienici",
+   "mostra": true
+  },
+  {
+   "titolo": "Piano primo e galleria",
+   "testo": "Al piano primo, a quota +5,20 m, il disimpegno di circa 97 m² si affaccia con parapetto curvo verso il vuoto sul campo. Da qui si gode una vista dall’alto su area di gioco, tribune e vetrate; sono presenti locali spogliatoio e un’uscita di sicurezza.",
+   "punti": "Disimpegno e galleria affacciata sul campo\nParapetto curvo\nVista dall’alto su campo e tribune\nUscita di sicurezza",
+   "mostra": true
+  },
+  {
+   "titolo": "Scale e collegamenti",
+   "testo": "La scala a chiocciola collega il foyer al piano primo. Dall’ingresso, la scala a sinistra scende al pianerottolo di distribuzione verso il campo, mentre la scala a destra conduce al seminterrato e agli spogliatoi; un ulteriore collegamento risale verso foyer e zona bar.",
+   "punti": "Scala a chiocciola per il piano primo\nScala sinistra verso distribuzione e campo\nScala destra verso seminterrato\nRisalita verso foyer e zona bar",
+   "mostra": true
+  },
+  {
+   "titolo": "Aree di servizio",
+   "testo": "La struttura comprende locali dedicati a supporto di atleti, squadre, arbitri e organizzazione: primo soccorso, zona interviste di circa 61 m², magazzino, locale di servizio, locale tecnico e vano tecnico.",
+   "punti": "Primo soccorso\nZona interviste\nMagazzino e locale di servizio\nLocale tecnico e vano tecnico",
+   "mostra": true
+  },
+  {
+   "titolo": "Percorsi e accessibilità",
+   "testo": "L’ingresso pubblico è collegato al foyer da una rampa con pendenza dell’8%. I percorsi interni comprendono aree di rotazione per persone con disabilità e collegamenti verticali tra foyer, distribuzione, seminterrato e piano primo.",
+   "punti": "Rampa di accesso all’ingresso\nAree di rotazione\nDistribuzione ampia e leggibile\nCollegamenti tra i livelli",
+   "mostra": true
+  }
+ ]
+}

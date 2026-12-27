@@ -1,0 +1,40 @@
+{
+  "foto": [
+    {
+      "titolo": "Sala e parquet",
+      "categoria": "foto",
+      "foto": "/assets/img/foto-sala-parquet.jpg",
+      "descrizione": "Fotografia reale"
+    },
+    {
+      "titolo": "Scala e nuvola",
+      "categoria": "foto",
+      "foto": "/assets/img/foto-nuvola-scala.jpg",
+      "descrizione": "Fotografia reale"
+    },
+    {
+      "titolo": "Piattaforma",
+      "categoria": "foto",
+      "foto": "/assets/img/foto-cantiere-piattaforma.jpg",
+      "descrizione": "Fotografia reale"
+    },
+    {
+      "titolo": "Render tribune",
+      "categoria": "render",
+      "foto": "/assets/img/render-progetto-tribune.jpg",
+      "descrizione": "Render di progetto"
+    },
+    {
+      "titolo": "Pianta seminterrato",
+      "categoria": "tavola",
+      "foto": "/assets/img/tavola-pianta-seminterrato.jpg",
+      "descrizione": "Tavola tecnica"
+    },
+    {
+      "titolo": "Sezioni",
+      "categoria": "tavola",
+      "foto": "/assets/img/tavola-sezioni.jpg",
+      "descrizione": "Tavola tecnica"
+    }
+  ]
+}

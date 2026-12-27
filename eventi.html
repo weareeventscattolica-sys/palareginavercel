@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Pala Regina — Palazzetto dello Sport di Cattolica</title>
+<link href="assets/img/favicon-pala-regina.png" rel="icon"/>
+<link href="assets/css/site.css" rel="stylesheet"/><link href="assets/css/palazzetto-3d.css" rel="stylesheet"/></head>
+<body><a class="skip" href="#main">Vai al contenuto</a>
+<header class="hdr"><div class="wrap in">
+<a aria-label="Pala Regina — Palazzetto dello Sport Cattolica, home" class="brand" href="./index.html"><img alt="Pala Regina — Palasport Cattolica" class="brand-logo" src="./assets/img/logo-pala-regina.png"/></a>
+<nav aria-label="Principale" class="nav" id="nav"><ul><li><a aria-current="page" href="./index.html">Home</a></li><li><a href="./la-struttura.html">La struttura</a></li><li><a href="./visita-3d.html">Visita 3D</a></li><li><a href="./spazi-e-servizi.html">Spazi e servizi</a></li><li><a href="./eventi.html">Eventi</a></li><li><a href="./organizza-il-tuo-evento.html">Organizza il tuo evento</a></li><li><a href="./galleria.html">Galleria</a></li><li><a href="./contatti.html">Contatti</a></li></ul></nav>
+<a class="btn sm" href="./organizza-il-tuo-evento.html">Organizza un evento</a>
+<button aria-controls="nav" aria-expanded="false" class="menu-btn" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false');this.textContent=o?'Chiudi':'Menu';" type="button">Menu</button>
+</div></header><main id="main">
+<section class="phead"><div class="wrap"><span class="eyebrow rv">Eventi</span><h1 class="rv d1" data-edit="eventi-1">Un palco<br/>per ogni evento</h1><p class="lead rv d2" data-edit="eventi-2">Calendario degli appuntamenti e possibili utilizzi della struttura.</p></div></section>
+<section class="sec"><div class="wrap" data-src="data/eventi.json" id="events">
+<span class="eyebrow">Calendario</span><h2 data-edit="eventi-3">Prossimi eventi</h2>
+<div class="filters"><div id="ev-chips" style="display:flex;flex-wrap:wrap;gap:10px"></div>
+<label>Dal<input id="ev-from" type="date"/></label><label>Al<input id="ev-to" type="date"/></label></div>
+<div id="ev-list"></div>
+<div class="empty" id="ev-empty"><p data-edit="eventi-4" style="margin:0">Il calendario è in aggiornamento.</p></div>
+<noscript><p data-edit="eventi-5">Il calendario richiede JavaScript. Al momento non ci sono eventi pubblicati.</p></noscript></div></section>
+<section class="sec deep"><div class="wrap"><span class="eyebrow rv">Possibili utilizzi</span><h2 class="rv d1" data-edit="eventi-6">Cosa si può organizzare</h2>
+<div class="cards"><article class="card rv" id="sport"><span class="num">01</span><h3 data-edit="eventi-7">Sport</h3><p data-edit="eventi-8">Basket, pallavolo, tornei, competizioni e manifestazioni sportive.</p><ul><li data-edit="eventi-9">Basket</li><li data-edit="eventi-10">Pallavolo</li><li data-edit="eventi-11">Tornei e competizioni</li><li data-edit="eventi-12">Eventi e manifestazioni sportive</li></ul>
+<a class="btn sm" href="./organizza-il-tuo-evento.html?tipo=Sport">Richiedi informazioni</a></article><article class="card rv" id="musica-e-intrattenimento"><span class="num">02</span><h3 data-edit="eventi-13">Musica e intrattenimento</h3><p data-edit="eventi-14">Concerti, live music, DJ set, spettacoli ed eventi culturali.</p><ul><li data-edit="eventi-15">Concerti</li><li data-edit="eventi-16">Live music</li><li data-edit="eventi-17">DJ set</li><li data-edit="eventi-18">Spettacoli</li><li data-edit="eventi-19">Eventi culturali</li></ul>
+<a class="btn sm" href="./organizza-il-tuo-evento.html?tipo=Musica%20e%20intrattenimento">Richiedi informazioni</a></article><article class="card rv" id="fiere-e-manifestazioni"><span class="num">03</span><h3 data-edit="eventi-20">Fiere e manifestazioni</h3><p data-edit="eventi-21">Fiere, esposizioni, mostre e manifestazioni pubbliche.</p><ul><li data-edit="eventi-22">Fiere</li><li data-edit="eventi-23">Esposizioni</li><li data-edit="eventi-24">Mostre</li><li data-edit="eventi-25">Manifestazioni pubbliche</li></ul>
+<a class="btn sm" href="./organizza-il-tuo-evento.html?tipo=Fiere%20e%20manifestazioni">Richiedi informazioni</a></article><article class="card rv" id="business-e-aziende"><span class="num">04</span><h3 data-edit="eventi-26">Business e aziende</h3><p data-edit="eventi-27">Convention, conferenze, presentazioni, eventi aziendali e iniziative promozionali.</p><ul><li data-edit="eventi-28">Convention</li><li data-edit="eventi-29">Conferenze</li><li data-edit="eventi-30">Presentazioni</li><li data-edit="eventi-31">Eventi aziendali</li><li data-edit="eventi-32">Meeting e iniziative promozionali</li></ul>
+<a class="btn sm" href="./organizza-il-tuo-evento.html?tipo=Business%20e%20aziende">Richiedi informazioni</a></article></div><p class="note" data-edit="eventi-33">Le categorie indicano possibili utilizzi della struttura da valutare caso per caso, non eventi confermati.</p></div></section>
+</main><footer class="ftr"><div class="wrap">
+<div class="g">
+<div><a class="brand" href="./index.html" style="margin-bottom:18px"><img alt="Pala Regina — Palasport Cattolica" class="brand-logo" src="./assets/img/logo-pala-regina.png"/></a>
+<p style="max-width:30ch;opacity:.8">Sport, musica, spettacoli e grandi eventi nel cuore della Riviera Romagnola.</p></div>
+<div><h4>Esplora</h4><ul><li><a href="./la-struttura.html">La struttura</a></li><li><a href="./visita-3d.html">Visita 3D</a></li><li><a href="./spazi-e-servizi.html">Spazi e servizi</a></li><li><a href="./galleria.html">Galleria</a></li></ul></div>
+<div><h4>Eventi</h4><ul><li><a href="./eventi.html">Calendario</a></li><li><a href="./organizza-il-tuo-evento.html">Organizza il tuo evento</a></li></ul></div>
+<div><h4>Contatti</h4><ul><li><a href="tel:+393758089885">375 808 9885</a></li><li><a href="https://wa.me/393758089885" rel="noopener" target="_blank">WhatsApp</a></li><li>Cattolica (RN)</li><li><a href="./contatti.html">Tutti i contatti</a></li></ul></div>
+</div>
+<div class="legal"><span>© Pala Regina — Palasport Cattolica.</span>
+<span><a href="./privacy.html">Privacy e cookie (da completare)</a></span></div>
+</div></footer>
+<a aria-label="Scrivici su WhatsApp al 375 808 9885" class="wa" href="https://wa.me/393758089885" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.2 1 4.2 2.6 5.7L4 21l4-1.7c1.2.4 2.6.6 4 .6 5.5 0 10-3.9 10-8.7S17.5 3 12 3Z"></path></svg><span>WhatsApp</span></a>
+<script defer="" src="assets/js/site.js"></script><script defer="True" src="assets/js/contenuti.js"></script></body></html>

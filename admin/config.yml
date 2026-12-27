@@ -1,0 +1,95 @@
+backend:
+  name: github
+  repo: weareeventscattolica-sys/palaregina
+  branch: main
+  base_url: https://palareginasitoweb.vercel.app
+  auth_endpoint: api/auth
+media_folder: "assets/img/eventi"
+public_folder: "/assets/img/eventi"
+locale: it
+collections:
+  - name: eventi
+    label: Eventi
+    files:
+      - name: lista
+        label: Lista eventi
+        file: data/eventi.json
+        fields:
+          - label: Eventi
+            name: eventi
+            widget: list
+            fields:
+              - {label: Titolo, name: titolo, widget: string}
+              - {label: Data, name: data, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false}
+              - {label: Ora, name: ora, widget: string, required: false}
+              - {label: Categoria, name: categoria, widget: select, options: ["Sport", "Musica e intrattenimento", "Fiere e manifestazioni", "Business e aziende"], default: "Sport"}
+              - {label: Descrizione, name: descrizione, widget: text, required: false}
+              - {label: Foto, name: foto, widget: image, required: false}
+              - {label: Mostra pulsante biglietti, name: mostra_pulsante, widget: boolean, default: false}
+              - {label: Testo pulsante, name: testo_pulsante, widget: string, required: false}
+              - {label: Link biglietti, name: link_biglietti, widget: string, required: false}
+  - name: contatti
+    label: Contatti
+    files:
+      - name: dati
+        label: Dati contatti
+        file: data/contatti.json
+        fields:
+          - {label: Telefono, name: telefono, widget: string, required: false}
+          - {label: WhatsApp, name: whatsapp, widget: string, required: false}
+          - {label: Email, name: email, widget: string, required: false}
+          - {label: Indirizzo, name: indirizzo, widget: string, required: false}
+  - name: galleria
+    label: Galleria
+    files:
+      - name: foto
+        label: Foto galleria
+        file: data/galleria.json
+        fields:
+          - label: Foto
+            name: foto
+            widget: list
+            fields:
+              - {label: Titolo, name: titolo, widget: string}
+              - {label: Sezione, name: categoria, widget: select, options: [{label: "Fotografie reali", value: foto}, {label: Render, value: render}, {label: "Tavole tecniche", value: tavola}, {label: Altro, value: altro}], default: foto}
+              - {label: Immagine, name: foto, widget: image}
+              - {label: Descrizione, name: descrizione, widget: string, required: false}
+
+  - name: pagine
+    label: Pagine e testi
+    files:
+      - name: contenuti
+        label: Tutti i testi e le immagini delle pagine
+        file: data/contenuti.json
+        fields:
+          - label: Pagine
+            name: pagine
+            widget: list
+            fields:
+              - {label: File pagina (non cambiare), name: pagina, widget: string}
+              - {label: Nome pagina, name: nome, widget: string}
+              - label: Testi e immagini
+                name: elementi
+                widget: list
+                fields:
+                  - {label: ID (non cambiare), name: id, widget: string}
+                  - {label: Dove si trova, name: etichetta, widget: string}
+                  - {label: Testo, name: testo, widget: text, required: false}
+                  - {label: Immagine, name: immagine, widget: image, required: false}
+                  - {label: Mostra sul sito, name: mostra, widget: boolean, default: true}
+
+  - name: spazi
+    label: Spazi e servizi
+    files:
+      - name: schede
+        label: Schede spazi
+        file: data/spazi.json
+        fields:
+          - label: Schede
+            name: schede
+            widget: list
+            fields:
+              - {label: Titolo, name: titolo, widget: string}
+              - {label: Testo, name: testo, widget: text}
+              - {label: Punti elenco (uno per riga), name: punti, widget: text, required: false}
+              - {label: Mostra sul sito, name: mostra, widget: boolean, default: true}

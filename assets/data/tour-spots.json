@@ -1,0 +1,166 @@
+{
+ "_note": "Coordinate in metri, origine al centro del campo (x verso l'estremità est della sala, z verso il basso della pianta). y = quota del pavimento da cui si osserva; h = quota del segnaposto. Fonte: piante as-built AB-A-00-0001..0006 (scala 1:50). source: 'tavola' = dato leggibile sulla tavola; 'da confermare' = non verificato.",
+ "spots": [
+  {
+   "id": "ingresso",
+   "name": "Ingresso al pubblico",
+   "pos": [
+    -23.5,
+    -19.5
+   ],
+   "eye": [
+    -23.5,
+    -14.5
+   ],
+   "y": 0.68,
+   "h": 3.2,
+   "text": "Ingresso al pubblico (circa 50 m² in tavola) sul lato nord del foyer, a quota +0,68 m. Il vestibolo a pianta pentagonale immette nel foyer.",
+   "source": "tavola"
+  },
+  {
+   "id": "foyer",
+   "name": "Foyer e area ristoro",
+   "pos": [
+    -31,
+    0
+   ],
+   "eye": [
+    -22,
+    9
+   ],
+   "y": 0.68,
+   "h": 3.5,
+   "text": "Il foyer con area ristoro misura circa 503 m² (tavola del piano terra) e ha un'altezza utile minima di 2,70 m. Colonne tonde e facciata vetrata lungo il perimetro ovale. Allestimento e servizi: da confermare.",
+   "source": "tavola"
+  },
+  {
+   "id": "scala",
+   "name": "Scala elicoidale e ascensore",
+   "pos": [
+    -20,
+    -6.9
+   ],
+   "eye": [
+    -26,
+    -2
+   ],
+   "y": 0.68,
+   "h": 4.5,
+   "text": "Una scala a chiocciola con circa 27 alzate gira attorno al vano ascensore e porta dal foyer (+0,68 m) al piano primo (+5,20 m). Puoi salirla camminando.",
+   "source": "tavola"
+  },
+  {
+   "id": "nuvola",
+   "name": "Piano primo e «nuvola»",
+   "pos": [
+    -32,
+    0
+   ],
+   "eye": [
+    -22.5,
+    -9.5
+   ],
+   "y": 5.2,
+   "h": 7.6,
+   "text": "Il piano primo, a quota +5,20 m, ospita gli spogliatoi C e D (circa 31,6 m² ciascuno), antibagni, docce, WC e il disimpegno che gira attorno al volume a forma di foglia. Il controsoffitto in legenda è chiamato «nuvola»; nelle foto il suo intradosso è rivestito in materiale argentato. Spogliatoi non visitabili nel modello.",
+   "source": "tavola"
+  },
+  {
+   "id": "campo",
+   "name": "Campo da gioco",
+   "pos": [
+    0,
+    0
+   ],
+   "eye": [
+    -10,
+    13
+   ],
+   "y": 0.0,
+   "h": 0.2,
+   "text": "Campo da gioco di circa 613,9 m² con altezza utile di 9,00 m, pavimentazione sportiva in legno (F01), a circa −2,15 m rispetto alle piattaforme laterali a quota 0,00. Tracciature da pallacanestro.",
+   "source": "tavola"
+  },
+  {
+   "id": "piattaforme",
+   "name": "Piattaforme e rampa laterali",
+   "pos": [
+    -5,
+    12.8
+   ],
+   "eye": [
+    -16,
+    12.8
+   ],
+   "y": 0.68,
+   "h": 1.6,
+   "text": "Ai lati lunghi della sala due fasce a quota 0,00 si raccordano al foyer con una rampa (8%, circa 8,5 m). Nelle foto di cantiere sono in calcestruzzo grezzo con parapetto bianco e gradini verso il campo. Il parapetto in plexiglass è indicato in tavola come escluso dall'appalto.",
+   "source": "tavola"
+  },
+  {
+   "id": "copertura",
+   "name": "Copertura lignea",
+   "pos": [
+    0,
+    0
+   ],
+   "eye": [
+    -12,
+    11
+   ],
+   "y": 0.0,
+   "h": 8.8,
+   "text": "Copertura a volta con travi lamellari in legno e ampie vetrate sui due lati lunghi tra i pilastri. Le quote di imposta e colmo (circa +9,2 m) sono indicative, da sezione.",
+   "source": "tavola"
+  },
+  {
+   "id": "collegamento",
+   "name": "Dai servizi al campo",
+   "pos": [
+    -20.4,
+    -2.9
+   ],
+   "eye": [
+    -27,
+    -2.9
+   ],
+   "y": -3.4,
+   "h": -1.0,
+   "text": "Il campo (circa −2,15 m) è collegato ai servizi (−3,40 m) dal connettivo dell'area di gioco (−1,80 m), raggiunto con due scale. Nel modello sono rampe dritte di 8 alzate: le scale reali hanno forma e pianerottoli diversi.",
+   "source": "tavola"
+  },
+  {
+   "id": "servizi",
+   "name": "Seminterrato: spogliatoi e servizi",
+   "pos": [
+    -36,
+    -10
+   ],
+   "eye": [
+    -30,
+    -1
+   ],
+   "y": -3.4,
+   "h": -1.2,
+   "text": "Seminterrato a quota circa −3,40 m: ingresso atleti, spogliatoi A e B, locali tecnici, magazzino, primo soccorso e zona interviste. Muri ricavati dalla pianta. Due scale portano al connettivo dell'area di gioco (−1,80 m) e da lì al campo.",
+   "source": "tavola"
+  },
+  {
+   "id": "tribune",
+   "name": "Tribune e posti a sedere",
+   "pos": [
+    0,
+    13
+   ],
+   "eye": [
+    0,
+    12
+   ],
+   "y": 0.0,
+   "h": 2.2,
+   "text": "Nessun dato verificato su tribune o posti a sedere: l'unico riferimento è un render di progetto, non confermato come realizzato. Per questo non sono rappresentate.",
+   "source": "da confermare",
+   "marker_only": true
+  }
+ ]
+}
