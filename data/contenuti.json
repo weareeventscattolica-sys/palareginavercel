@@ -1,994 +1,994 @@
 {
- "pagine": [
-  {
-   "pagina": "contatti.html",
-   "nome": "Contatti",
-   "elementi": [
+  "pagine": [
     {
-     "id": "contatti-1",
-     "etichetta": "Parliamone",
-     "testo": "Parliamone",
-     "mostra": true
+      "pagina": "contatti.html",
+      "nome": "Contatti",
+      "elementi": [
+        {
+          "id": "contatti-1",
+          "etichetta": "Parliamone",
+          "testo": "Parliamone",
+          "mostra": true
+        },
+        {
+          "id": "contatti-2",
+          "etichetta": "Per informazioni sulla struttura, proposte di eventi, manife",
+          "testo": "Per informazioni sulla struttura, proposte di eventi, manifestazioni, fiere e convention.",
+          "mostra": true
+        },
+        {
+          "id": "contatti-3",
+          "etichetta": "Telefono e WhatsApp",
+          "testo": "Telefono e WhatsApp",
+          "mostra": true
+        },
+        {
+          "id": "contatti-4",
+          "etichetta": "375 808 9885",
+          "testo": "375 808 9885",
+          "mostra": true
+        },
+        {
+          "id": "contatti-5",
+          "etichetta": "Apri WhatsApp",
+          "testo": "Apri WhatsApp",
+          "mostra": true
+        },
+        {
+          "id": "contatti-6",
+          "etichetta": "Dove siamo",
+          "testo": "Dove siamo",
+          "mostra": true
+        },
+        {
+          "id": "contatti-7",
+          "etichetta": "Cattolica (RN), Emilia-Romagna.",
+          "testo": "Cattolica (RN), Emilia-Romagna.",
+          "mostra": true
+        },
+        {
+          "id": "contatti-8",
+          "etichetta": "Pala Regina si trova a Cattolica (RN). Per informazioni e di",
+          "testo": "Pala Regina si trova a Cattolica (RN). Per informazioni e disponibilità contattaci al telefono o su WhatsApp.",
+          "mostra": true
+        },
+        {
+          "id": "contatti-9",
+          "etichetta": "Richiedi informazioni",
+          "testo": "Richiedi informazioni",
+          "mostra": true
+        },
+        {
+          "id": "contatti-10",
+          "etichetta": "Non compilare",
+          "testo": "Non compilare",
+          "mostra": true
+        },
+        {
+          "id": "contatti-11",
+          "etichetta": "La richiesta non è una prenotazione: la disponibilità viene ",
+          "testo": "La richiesta non è una prenotazione: la disponibilità viene verificata prima di qualsiasi conferma. La richiesta arriva direttamente all'amministratore, che ti risponde dopo aver verificato la disponibilità.",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-2",
-     "etichetta": "Per informazioni sulla struttura, proposte di eventi, manife",
-     "testo": "Per informazioni sulla struttura, proposte di eventi, manifestazioni, fiere e convention.",
-     "mostra": true
+      "pagina": "eventi.html",
+      "nome": "Eventi",
+      "elementi": [
+        {
+          "id": "eventi-1",
+          "etichetta": "Un palco per ogni evento",
+          "testo": "Un palco per ogni evento",
+          "mostra": true
+        },
+        {
+          "id": "eventi-2",
+          "etichetta": "Calendario degli appuntamenti e possibili utilizzi della str",
+          "testo": "Calendario degli appuntamenti e possibili utilizzi della struttura.",
+          "mostra": true
+        },
+        {
+          "id": "eventi-3",
+          "etichetta": "Prossimi eventi",
+          "testo": "Prossimi eventi",
+          "mostra": true
+        },
+        {
+          "id": "eventi-4",
+          "etichetta": "Il calendario è in aggiornamento.",
+          "testo": "Il calendario è in aggiornamento.",
+          "mostra": true
+        },
+        {
+          "id": "eventi-5",
+          "etichetta": "Il calendario richiede JavaScript. Al momento non ci sono ev",
+          "testo": "Il calendario richiede JavaScript. Al momento non ci sono eventi pubblicati.",
+          "mostra": true
+        },
+        {
+          "id": "eventi-6",
+          "etichetta": "Cosa si può organizzare",
+          "testo": "Cosa si può organizzare",
+          "mostra": true
+        },
+        {
+          "id": "eventi-7",
+          "etichetta": "Sport",
+          "testo": "Sport",
+          "mostra": true
+        },
+        {
+          "id": "eventi-8",
+          "etichetta": "Basket, pallavolo, tornei, competizioni e manifestazioni spo",
+          "testo": "Basket, pallavolo, tornei, competizioni e manifestazioni sportive.",
+          "mostra": true
+        },
+        {
+          "id": "eventi-9",
+          "etichetta": "Basket",
+          "testo": "Basket",
+          "mostra": true
+        },
+        {
+          "id": "eventi-10",
+          "etichetta": "Pallavolo",
+          "testo": "Pallavolo",
+          "mostra": true
+        },
+        {
+          "id": "eventi-11",
+          "etichetta": "Tornei e competizioni",
+          "testo": "Tornei e competizioni",
+          "mostra": true
+        },
+        {
+          "id": "eventi-12",
+          "etichetta": "Eventi e manifestazioni sportive",
+          "testo": "Eventi e manifestazioni sportive",
+          "mostra": true
+        },
+        {
+          "id": "eventi-13",
+          "etichetta": "Musica e intrattenimento",
+          "testo": "Musica e intrattenimento",
+          "mostra": true
+        },
+        {
+          "id": "eventi-14",
+          "etichetta": "Concerti, live music, DJ set, spettacoli ed eventi culturali",
+          "testo": "Concerti, live music, DJ set, spettacoli ed eventi culturali.",
+          "mostra": true
+        },
+        {
+          "id": "eventi-15",
+          "etichetta": "Concerti",
+          "testo": "Concerti",
+          "mostra": true
+        },
+        {
+          "id": "eventi-16",
+          "etichetta": "Live music",
+          "testo": "Live music",
+          "mostra": true
+        },
+        {
+          "id": "eventi-17",
+          "etichetta": "DJ set",
+          "testo": "DJ set",
+          "mostra": true
+        },
+        {
+          "id": "eventi-18",
+          "etichetta": "Spettacoli",
+          "testo": "Spettacoli",
+          "mostra": true
+        },
+        {
+          "id": "eventi-19",
+          "etichetta": "Eventi culturali",
+          "testo": "Eventi culturali",
+          "mostra": true
+        },
+        {
+          "id": "eventi-20",
+          "etichetta": "Fiere e manifestazioni",
+          "testo": "Fiere e manifestazioni",
+          "mostra": true
+        },
+        {
+          "id": "eventi-21",
+          "etichetta": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
+          "testo": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
+          "mostra": true
+        },
+        {
+          "id": "eventi-22",
+          "etichetta": "Fiere",
+          "testo": "Fiere",
+          "mostra": true
+        },
+        {
+          "id": "eventi-23",
+          "etichetta": "Esposizioni",
+          "testo": "Esposizioni",
+          "mostra": true
+        },
+        {
+          "id": "eventi-24",
+          "etichetta": "Mostre",
+          "testo": "Mostre",
+          "mostra": true
+        },
+        {
+          "id": "eventi-25",
+          "etichetta": "Manifestazioni pubbliche",
+          "testo": "Manifestazioni pubbliche",
+          "mostra": true
+        },
+        {
+          "id": "eventi-26",
+          "etichetta": "Business e aziende",
+          "testo": "Business e aziende",
+          "mostra": true
+        },
+        {
+          "id": "eventi-27",
+          "etichetta": "Convention, conferenze, presentazioni, eventi aziendali e in",
+          "testo": "Convention, conferenze, presentazioni, eventi aziendali e iniziative promozionali.",
+          "mostra": true
+        },
+        {
+          "id": "eventi-28",
+          "etichetta": "Convention",
+          "testo": "Convention",
+          "mostra": true
+        },
+        {
+          "id": "eventi-29",
+          "etichetta": "Conferenze",
+          "testo": "Conferenze",
+          "mostra": true
+        },
+        {
+          "id": "eventi-30",
+          "etichetta": "Presentazioni",
+          "testo": "Presentazioni",
+          "mostra": true
+        },
+        {
+          "id": "eventi-31",
+          "etichetta": "Eventi aziendali",
+          "testo": "Eventi aziendali",
+          "mostra": true
+        },
+        {
+          "id": "eventi-32",
+          "etichetta": "Meeting e iniziative promozionali",
+          "testo": "Meeting e iniziative promozionali",
+          "mostra": true
+        },
+        {
+          "id": "eventi-33",
+          "etichetta": "Le categorie indicano possibili utilizzi della struttura da ",
+          "testo": "Le categorie indicano possibili utilizzi della struttura da valutare caso per caso, non eventi confermati.",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-3",
-     "etichetta": "Telefono e WhatsApp",
-     "testo": "Telefono e WhatsApp",
-     "mostra": true
+      "pagina": "galleria.html",
+      "nome": "Galleria",
+      "elementi": [
+        {
+          "id": "galleria-1",
+          "etichetta": "Immagini e tavole",
+          "testo": "Immagini e tavole",
+          "mostra": true
+        },
+        {
+          "id": "galleria-2",
+          "etichetta": "Ogni contenuto indica se è una fotografia reale, un render o",
+          "testo": "Ogni contenuto indica se è una fotografia reale, un render o una tavola tecnica.",
+          "mostra": true
+        },
+        {
+          "id": "galleria-3",
+          "etichetta": "Fotografie reali",
+          "testo": "Fotografie reali",
+          "mostra": true
+        },
+        {
+          "id": "galleria-4",
+          "etichetta": "Le immagini si gestiscono dal pannello admin, sezione Galler",
+          "testo": "Le immagini si gestiscono dal pannello admin, sezione Galleria. Prima di pubblicare una foto verifica permessi e crediti.",
+          "mostra": true
+        },
+        {
+          "id": "galleria-5",
+          "etichetta": "Render",
+          "testo": "Render",
+          "mostra": true
+        },
+        {
+          "id": "galleria-6",
+          "etichetta": "Tavole tecniche",
+          "testo": "Tavole tecniche",
+          "mostra": true
+        },
+        {
+          "id": "galleria-7",
+          "etichetta": "Immagine ",
+          "immagine": "",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-4",
-     "etichetta": "375 808 9885",
-     "testo": "375 808 9885",
-     "mostra": true
+      "pagina": "index.html",
+      "nome": "Index",
+      "elementi": [
+        {
+          "id": "index-1",
+          "etichetta": "Non solo sport. Il palco è tuo.",
+          "testo": "Non solo sport. Il palco è tuo.",
+          "mostra": true
+        },
+        {
+          "id": "index-2",
+          "etichetta": "Sport, musica, spettacoli e grandi eventi. Un unico spazio, ",
+          "testo": "Sport, musica, spettacoli e grandi eventi. Un unico spazio, infinite possibilità. Benvenuti al Pala Regina di Cattolica.",
+          "mostra": true
+        },
+        {
+          "id": "index-3",
+          "etichetta": "Un palazzetto che cambia pelle",
+          "testo": "Un palazzetto che cambia pelle",
+          "mostra": true
+        },
+        {
+          "id": "index-4",
+          "etichetta": "Il Pala Regina è pensato come struttura polifunzionale: un c",
+          "testo": "Il Pala Regina è pensato come struttura polifunzionale: un campo da gioco al centro, servizi e spogliatoi, un ampio ingresso per atleti e personale, una grande copertura a volta.",
+          "mostra": true
+        },
+        {
+          "id": "index-5",
+          "etichetta": "Dalle partite ai concerti, dalle fiere alle convention, ogni",
+          "testo": "Dalle partite ai concerti, dalle fiere alle convention, ogni configurazione viene valutata insieme a chi organizza, compatibilmente con le caratteristiche e le autorizzazioni della struttura.",
+          "mostra": true
+        },
+        {
+          "id": "index-6",
+          "etichetta": "Quattro mondi, un solo spazio",
+          "testo": "Quattro mondi, un solo spazio",
+          "mostra": true
+        },
+        {
+          "id": "index-7",
+          "etichetta": "Sport",
+          "testo": "Sport",
+          "mostra": true
+        },
+        {
+          "id": "index-8",
+          "etichetta": "Basket, pallavolo, tornei, competizioni e manifestazioni spo",
+          "testo": "Basket, pallavolo, tornei, competizioni e manifestazioni sportive.",
+          "mostra": true
+        },
+        {
+          "id": "index-9",
+          "etichetta": "Musica e intrattenimento",
+          "testo": "Musica e intrattenimento",
+          "mostra": true
+        },
+        {
+          "id": "index-10",
+          "etichetta": "Concerti, live music, DJ set, spettacoli ed eventi culturali",
+          "testo": "Concerti, live music, DJ set, spettacoli ed eventi culturali.",
+          "mostra": true
+        },
+        {
+          "id": "index-11",
+          "etichetta": "Fiere e manifestazioni",
+          "testo": "Fiere e manifestazioni",
+          "mostra": true
+        },
+        {
+          "id": "index-12",
+          "etichetta": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
+          "testo": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
+          "mostra": true
+        },
+        {
+          "id": "index-13",
+          "etichetta": "Business e aziende",
+          "testo": "Business e aziende",
+          "mostra": true
+        },
+        {
+          "id": "index-14",
+          "etichetta": "Convention, conferenze, presentazioni, eventi aziendali e in",
+          "testo": "Convention, conferenze, presentazioni, eventi aziendali e iniziative promozionali.",
+          "mostra": true
+        },
+        {
+          "id": "index-15",
+          "etichetta": "Le categorie indicano possibili utilizzi della struttura da ",
+          "testo": "Le categorie indicano possibili utilizzi della struttura da valutare caso per caso, non eventi confermati.",
+          "mostra": true
+        },
+        {
+          "id": "index-16",
+          "etichetta": "Entra prima di arrivare",
+          "testo": "Entra prima di arrivare",
+          "mostra": true
+        },
+        {
+          "id": "index-17",
+          "etichetta": "Cammina nel palazzetto dal browser: dal computer con mouse e",
+          "testo": "Cammina nel palazzetto dal browser: dal computer con mouse e tastiera, dallo smartphone con il joystick. Visita guidata, vista dall'alto, punti informativi.",
+          "mostra": true
+        },
+        {
+          "id": "index-18",
+          "etichetta": "Esplora seminterrato, foyer e zona bar, campo, tribune nord ",
+          "testo": "Esplora seminterrato, foyer e zona bar, campo, tribune nord e sud, scala a chiocciola e piano primo con galleria affacciata sull’area di gioco.",
+          "mostra": true
+        },
+        {
+          "id": "index-19",
+          "etichetta": "Ambienti del palazzetto",
+          "testo": "Ambienti del palazzetto",
+          "mostra": true
+        },
+        {
+          "id": "index-20",
+          "etichetta": "Area di gioco",
+          "testo": "Area di gioco",
+          "mostra": true
+        },
+        {
+          "id": "index-21",
+          "etichetta": "Campo con pavimentazione sportiva in legno e connettivo dedi",
+          "testo": "Campo con pavimentazione sportiva in legno e connettivo dedicato.",
+          "mostra": true
+        },
+        {
+          "id": "index-22",
+          "etichetta": "Ingresso atleti",
+          "testo": "Ingresso atleti",
+          "mostra": true
+        },
+        {
+          "id": "index-23",
+          "etichetta": "Ampio ingresso per atleti e personale sportivo.",
+          "testo": "Ampio ingresso per atleti e personale sportivo.",
+          "mostra": true
+        },
+        {
+          "id": "index-24",
+          "etichetta": "Spogliatoi",
+          "testo": "Spogliatoi",
+          "mostra": true
+        },
+        {
+          "id": "index-25",
+          "etichetta": "Spogliatoi, spogliatoi arbitri, docce e servizi igienici.",
+          "testo": "Spogliatoi, spogliatoi arbitri, docce e servizi igienici.",
+          "mostra": true
+        },
+        {
+          "id": "index-26",
+          "etichetta": "Servizi di supporto",
+          "testo": "Servizi di supporto",
+          "mostra": true
+        },
+        {
+          "id": "index-27",
+          "etichetta": "Primo soccorso, zona interviste, magazzino e locali tecnici.",
+          "testo": "Primo soccorso, zona interviste, magazzino e locali tecnici.",
+          "mostra": true
+        },
+        {
+          "id": "index-28",
+          "etichetta": "Prossimi eventi",
+          "testo": "Prossimi eventi",
+          "mostra": true
+        },
+        {
+          "id": "index-29",
+          "etichetta": "Il calendario è in aggiornamento: gli eventi confermati comp",
+          "testo": "Il calendario è in aggiornamento: gli eventi confermati compariranno qui, con data, orario, organizzatore e collegamento alla biglietteria.",
+          "mostra": true
+        },
+        {
+          "id": "index-30",
+          "etichetta": "Immagini e tavole",
+          "testo": "Immagini e tavole",
+          "mostra": true
+        },
+        {
+          "id": "index-31",
+          "etichetta": "Fotografie reali, render e tavole tecniche, ciascuno con l'i",
+          "testo": "Fotografie reali, render e tavole tecniche, ciascuno con l'indicazione della propria natura.",
+          "mostra": true
+        },
+        {
+          "id": "index-32",
+          "etichetta": "Apri la galleria",
+          "testo": "Apri la galleria",
+          "mostra": true
+        },
+        {
+          "id": "index-33",
+          "etichetta": "Il tuo evento merita un grande palco.",
+          "testo": "Il tuo evento merita un grande palco.",
+          "mostra": true
+        },
+        {
+          "id": "index-34",
+          "etichetta": "Promoter, agenzie di spettacolo, associazioni sportive, azie",
+          "testo": "Promoter, agenzie di spettacolo, associazioni sportive, aziende ed enti: scrivici per verificare la disponibilità.",
+          "mostra": true
+        },
+        {
+          "id": "index-35",
+          "etichetta": "Parliamone",
+          "testo": "Parliamone",
+          "mostra": true
+        },
+        {
+          "id": "index-36",
+          "etichetta": "Telefono e WhatsApp: 375 808 9885",
+          "testo": "Telefono e WhatsApp: 375 808 9885",
+          "mostra": true
+        },
+        {
+          "id": "index-37",
+          "etichetta": "Scrivici su WhatsApp Tutti i contatti",
+          "testo": "Scrivici su WhatsApp Tutti i contatti",
+          "mostra": true
+        },
+        {
+          "id": "index-38",
+          "etichetta": "Prossimi eventi",
+          "testo": "Prossimi eventi",
+          "mostra": true
+        },
+        {
+          "id": "index-39",
+          "etichetta": "Immagine ",
+          "immagine": "./assets/img/simbolo-occhi-pala-regina.png",
+          "mostra": true
+        },
+        {
+          "id": "index-40",
+          "etichetta": "Immagine Pianta del piano seminterrato del palazzetto, tavola tecnica",
+          "immagine": "./assets/img/tavola-pianta-seminterrato.jpg",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-5",
-     "etichetta": "Apri WhatsApp",
-     "testo": "Apri WhatsApp",
-     "mostra": true
+      "pagina": "la-struttura.html",
+      "nome": "La Struttura",
+      "elementi": [
+        {
+          "id": "la-struttura-1",
+          "etichetta": "Una grande sala, molte configurazioni",
+          "testo": "Una grande sala, molte configurazioni",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-2",
+          "etichetta": "Campo, tribune, foyer, galleria e servizi: una struttura pen",
+          "testo": "Campo, tribune, foyer, galleria e servizi: una struttura pensata per sport, spettacoli ed eventi.",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-3",
+          "etichetta": "Pensata per adattarsi",
+          "testo": "Pensata per adattarsi",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-4",
+          "etichetta": "Al centro un campo da gioco con pavimentazione sportiva in l",
+          "testo": "Al centro un campo da gioco con pavimentazione sportiva in legno, sotto una copertura a volta con travi lignee. Attorno, un ingresso per atleti e personale, un connettivo che porta all'area di gioco e i locali di servizio.",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-5",
+          "etichetta": "Le possibili configurazioni per eventi e spettacoli vengono ",
+          "testo": "Le possibili configurazioni per eventi e spettacoli vengono studiate con l'organizzatore. Ogni allestimento è soggetto a verifica delle caratteristiche tecniche e delle autorizzazioni.",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-6",
+          "etichetta": "La struttura in sintesi",
+          "testo": "La struttura in sintesi",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-7",
+          "etichetta": "Pianta e sezioni",
+          "testo": "Pianta e sezioni",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-8",
+          "etichetta": "Documenti tecnici del progetto di riqualificazione. Pubblica",
+          "testo": "Documenti tecnici del progetto di riqualificazione. Pubblicazione da autorizzare con il Comune di Cattolica.",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-9",
+          "etichetta": "Esplora in 3D Spazi e servizi",
+          "testo": "Esplora in 3D Spazi e servizi",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-10",
+          "etichetta": "Immagine Pianta del piano seminterrato",
+          "immagine": "./assets/img/tavola-pianta-seminterrato.jpg",
+          "mostra": true
+        },
+        {
+          "id": "la-struttura-11",
+          "etichetta": "Immagine Sezioni longitudinale e trasversali",
+          "immagine": "./assets/img/tavola-sezioni.jpg",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-6",
-     "etichetta": "Dove siamo",
-     "testo": "Dove siamo",
-     "mostra": true
+      "pagina": "organizza-il-tuo-evento.html",
+      "nome": "Organizza Il Tuo Evento",
+      "elementi": [
+        {
+          "id": "organizza-il-tuo-evento-1",
+          "etichetta": "Il tuo evento merita un grande palco.",
+          "testo": "Il tuo evento merita un grande palco.",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-2",
+          "etichetta": "Per promoter, agenzie di spettacolo, associazioni sportive, ",
+          "testo": "Per promoter, agenzie di spettacolo, associazioni sportive, organizzatori di fiere, aziende ed enti.",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-3",
+          "etichetta": "Dalla richiesta alla verifica",
+          "testo": "Dalla richiesta alla verifica",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-4",
+          "etichetta": "Il Pala Regina può essere valutato per diversi tipi di alles",
+          "testo": "Il Pala Regina può essere valutato per diversi tipi di allestimento, compatibilmente con le caratteristiche e le autorizzazioni della struttura.",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-5",
+          "etichetta": "Descrivi il tuo evento con il modulo.",
+          "testo": "Descrivi il tuo evento con il modulo.",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-6",
+          "etichetta": "Verifichiamo la disponibilità delle date e la fattibilità de",
+          "testo": "Verifichiamo la disponibilità delle date e la fattibilità dell'allestimento.",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-7",
+          "etichetta": "Ti ricontattiamo: nessuna prenotazione è confermata automati",
+          "testo": "Ti ricontattiamo: nessuna prenotazione è confermata automaticamente.",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-8",
+          "etichetta": "A chi si rivolge: organizzatori di concerti, agenzie di spet",
+          "testo": "A chi si rivolge: organizzatori di concerti, agenzie di spettacolo, associazioni sportive, organizzatori di fiere, aziende, enti e associazioni, promoter di manifestazioni.",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-9",
+          "etichetta": "Per un contatto diretto: 375 808 9885 (telefono e WhatsApp).",
+          "testo": "Per un contatto diretto: 375 808 9885 (telefono e WhatsApp).",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-10",
+          "etichetta": "Non compilare",
+          "testo": "Non compilare",
+          "mostra": true
+        },
+        {
+          "id": "organizza-il-tuo-evento-11",
+          "etichetta": "La richiesta non è una prenotazione: la disponibilità viene ",
+          "testo": "La richiesta non è una prenotazione: la disponibilità viene verificata prima di qualsiasi conferma. Premendo Invia la richiesta arriva via email a weareeventscattolica@gmail.com.",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-7",
-     "etichetta": "Cattolica (RN), Emilia-Romagna.",
-     "testo": "Cattolica (RN), Emilia-Romagna.",
-     "mostra": true
+      "pagina": "privacy.html",
+      "nome": "Privacy",
+      "elementi": [
+        {
+          "id": "privacy-1",
+          "etichetta": "In fase di redazione",
+          "testo": "In fase di redazione",
+          "mostra": true
+        },
+        {
+          "id": "privacy-2",
+          "etichetta": "Questa pagina non è un testo legale.",
+          "testo": "Questa pagina non è un testo legale.",
+          "mostra": true
+        },
+        {
+          "id": "privacy-3",
+          "etichetta": "Testo da completare. L'informativa privacy e la cookie polic",
+          "testo": "Testo da completare. L'informativa privacy e la cookie policy vanno redatte con i dati verificati del titolare del trattamento e riviste da un professionista prima della pubblicazione.",
+          "mostra": true
+        },
+        {
+          "id": "privacy-4",
+          "etichetta": "Dati necessari",
+          "testo": "Dati necessari",
+          "mostra": true
+        },
+        {
+          "id": "privacy-5",
+          "etichetta": "Denominazione e dati di contatto del titolare del trattament",
+          "testo": "Denominazione e dati di contatto del titolare del trattamento",
+          "mostra": true
+        },
+        {
+          "id": "privacy-6",
+          "etichetta": "Indirizzo email di contatto per la privacy",
+          "testo": "Indirizzo email di contatto per la privacy",
+          "mostra": true
+        },
+        {
+          "id": "privacy-7",
+          "etichetta": "Finalità e basi giuridiche (risposta alle richieste, gestion",
+          "testo": "Finalità e basi giuridiche (risposta alle richieste, gestione eventi)",
+          "mostra": true
+        },
+        {
+          "id": "privacy-8",
+          "etichetta": "Tempi di conservazione delle richieste",
+          "testo": "Tempi di conservazione delle richieste",
+          "mostra": true
+        },
+        {
+          "id": "privacy-9",
+          "etichetta": "Eventuali servizi di terze parti (mappe, video, statistiche,",
+          "testo": "Eventuali servizi di terze parti (mappe, video, statistiche, WhatsApp)",
+          "mostra": true
+        },
+        {
+          "id": "privacy-10",
+          "etichetta": "Note tecniche dell'anteprima: il sito non usa cookie di prof",
+          "testo": "Note tecniche dell'anteprima: il sito non usa cookie di profilazione né strumenti di statistica. La pagina Visita 3D carica la libreria Three.js da una rete di distribuzione esterna (jsDelivr); sul sito definitivo conviene ospitarla in locale.",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-8",
-     "etichetta": "Pala Regina si trova a Cattolica (RN). Per informazioni e di",
-     "testo": "Pala Regina si trova a Cattolica (RN). Per informazioni e disponibilità contattaci al telefono o su WhatsApp.",
-     "mostra": true
+      "pagina": "spazi-e-servizi.html",
+      "nome": "Spazi E Servizi",
+      "elementi": [
+        {
+          "id": "spazi-e-servizi-1",
+          "etichetta": "Gli ambienti del palazzetto",
+          "testo": "Gli ambienti del palazzetto",
+          "mostra": true
+        },
+        {
+          "id": "spazi-e-servizi-2",
+          "etichetta": "Campo, tribune, foyer, spogliatoi e servizi: scopri gli ambi",
+          "testo": "Campo, tribune, foyer, spogliatoi e servizi: scopri gli ambienti del Pala Regina, livello per livello.",
+          "mostra": true
+        },
+        {
+          "id": "spazi-e-servizi-3",
+          "etichetta": "Esplora gli ambienti in 3D",
+          "testo": "Esplora gli ambienti in 3D",
+          "mostra": true
+        }
+      ]
     },
     {
-     "id": "contatti-9",
-     "etichetta": "Richiedi informazioni",
-     "testo": "Richiedi informazioni",
-     "mostra": true
-    },
-    {
-     "id": "contatti-10",
-     "etichetta": "Non compilare",
-     "testo": "Non compilare",
-     "mostra": true
-    },
-    {
-     "id": "contatti-11",
-     "etichetta": "La richiesta non è una prenotazione: la disponibilità viene ",
-     "testo": "La richiesta non è una prenotazione: la disponibilità viene verificata prima di qualsiasi conferma. La richiesta arriva direttamente all'amministratore, che ti risponde dopo aver verificato la disponibilità.",
-     "mostra": true
+      "pagina": "visita-3d.html",
+      "nome": "Visita 3D",
+      "elementi": [
+        {
+          "id": "visita-3d-1",
+          "etichetta": "Entra nel Pala Regina",
+          "testo": "Entra nel Pala Regina",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-2",
+          "etichetta": "Gira intorno alla struttura dal tuo browser e guarda i tre l",
+          "testo": "Gira intorno alla struttura dal tuo browser e guarda i tre livelli: piano terra con zona bar e riunioni, piano primo e piano interrato con gli spogliatoi, campo e tribune.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-3",
+          "etichetta": "Il tour 3D richiede JavaScript. Consulta le tavole qui sotto",
+          "testo": "Il tour 3D richiede JavaScript. Consulta le tavole qui sotto.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-4",
+          "etichetta": "Palazzetto dello Sport di Cattolica",
+          "testo": "Palazzetto dello Sport di Cattolica",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-5",
+          "etichetta": "Corpo ovale a ovest · campo ribassato a est · ricostruzione ",
+          "testo": "Corpo ovale a ovest · campo ribassato a est · ricostruzione dai video, quote dalle planimetrie as-built",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-6",
+          "etichetta": "Quote dei livelli",
+          "testo": "Quote dei livelli",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-7",
+          "etichetta": "Seminterrato — mega spazio, porte spogliatoi chiuse",
+          "testo": "Seminterrato — mega spazio, porte spogliatoi chiuse",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-8",
+          "etichetta": "−3,40 m",
+          "testo": "−3,40 m",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-9",
+          "etichetta": "Campo da gioco (ribassato)",
+          "testo": "Campo da gioco (ribassato)",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-10",
+          "etichetta": "−2,22 m",
+          "testo": "−2,22 m",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-11",
+          "etichetta": "Distribuzione / base tribune",
+          "testo": "Distribuzione / base tribune",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-12",
+          "etichetta": "−1,80 m",
+          "testo": "−1,80 m",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-13",
+          "etichetta": "Ingresso pubblico",
+          "testo": "Ingresso pubblico",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-14",
+          "etichetta": "0,00 m",
+          "testo": "0,00 m",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-15",
+          "etichetta": "Foyer / area ristoro",
+          "testo": "Foyer / area ristoro",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-16",
+          "etichetta": "+0,70 m",
+          "testo": "+0,70 m",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-17",
+          "etichetta": "Piano primo — due porte spogliatoi chiuse",
+          "testo": "Piano primo — due porte spogliatoi chiuse",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-18",
+          "etichetta": "+5,20 m",
+          "testo": "+5,20 m",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-19",
+          "etichetta": "Copertura corpo ovale",
+          "testo": "Copertura corpo ovale",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-20",
+          "etichetta": "+9,22 m",
+          "testo": "+9,22 m",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-21",
+          "etichetta": "Percorsi: ingresso pubblico → rampa → foyer; guardando il ca",
+          "testo": "Percorsi: ingresso pubblico → rampa → foyer; guardando il campo la scala a chiocciola parte a sinistra ed è l'unico accesso in camminata al piano primo; ascensore dopo il piccolissimo corridoio lato galleria curva. A sinistra una breve scala scende al pianerottolo e poi si gira verso il campo; a destra una scala scende al mega spazio seminterrato con porte spogliatoi chiuse; dall'altra parte si risale alla zona bar/foyer. Tribune solo sui lati lunghi nord e sud.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-22",
+          "etichetta": "Modello schematico in metri (ingombro ≈ 64 × 37,5 m), non un",
+          "testo": "Modello schematico in metri (ingombro ≈ 64 × 37,5 m), non un rilievo esecutivo.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-23",
+          "etichetta": "Cosa stai vedendo",
+          "testo": "Cosa stai vedendo",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-24",
+          "etichetta": "Il modello mostra tre livelli: piano sotto con gli spogliato",
+          "testo": "Il modello mostra tre livelli: piano sotto con gli spogliatoi, piano terra con zona bar e riunioni, campo ribassato e tribune nord/sud, piano sopra con gli spogliatoi e vista sul campo. Usa i pulsanti dei livelli per vedere dentro piano per piano.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-25",
+          "etichetta": "Trascina per girare intorno alla struttura e zooma per avvic",
+          "testo": "Trascina per girare intorno alla struttura e zooma per avvicinarti a scale, ascensore e collegamenti.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-26",
+          "etichetta": "Cosa puoi esplorare",
+          "testo": "Cosa puoi esplorare",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-27",
+          "etichetta": "Campo in legno con tracciature basket e rete da pallavolo.",
+          "testo": "Campo in legno con tracciature basket e rete da pallavolo.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-28",
+          "etichetta": "Tribune nord e sud con vetrate alle spalle.",
+          "testo": "Tribune nord e sud con vetrate alle spalle.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-29",
+          "etichetta": "Foyer ovale, zona bar, gradoni e colonne a imbuto.",
+          "testo": "Foyer ovale, zona bar, gradoni e colonne a imbuto.",
+          "mostra": true
+        },
+        {
+          "id": "visita-3d-30",
+          "etichetta": "Scala a chiocciola, galleria del piano primo e spogliatoi.",
+          "testo": "Scala a chiocciola, galleria del piano primo e spogliatoi.",
+          "mostra": true
+        }
+      ]
     }
-   ]
-  },
-  {
-   "pagina": "eventi.html",
-   "nome": "Eventi",
-   "elementi": [
-    {
-     "id": "eventi-1",
-     "etichetta": "Un palco per ogni evento",
-     "testo": "Un palco per ogni evento",
-     "mostra": true
-    },
-    {
-     "id": "eventi-2",
-     "etichetta": "Calendario degli appuntamenti e possibili utilizzi della str",
-     "testo": "Calendario degli appuntamenti e possibili utilizzi della struttura.",
-     "mostra": true
-    },
-    {
-     "id": "eventi-3",
-     "etichetta": "Prossimi eventi",
-     "testo": "Prossimi eventi",
-     "mostra": true
-    },
-    {
-     "id": "eventi-4",
-     "etichetta": "Il calendario è in aggiornamento.",
-     "testo": "Il calendario è in aggiornamento.",
-     "mostra": true
-    },
-    {
-     "id": "eventi-5",
-     "etichetta": "Il calendario richiede JavaScript. Al momento non ci sono ev",
-     "testo": "Il calendario richiede JavaScript. Al momento non ci sono eventi pubblicati.",
-     "mostra": true
-    },
-    {
-     "id": "eventi-6",
-     "etichetta": "Cosa si può organizzare",
-     "testo": "Cosa si può organizzare",
-     "mostra": true
-    },
-    {
-     "id": "eventi-7",
-     "etichetta": "Sport",
-     "testo": "Sport",
-     "mostra": true
-    },
-    {
-     "id": "eventi-8",
-     "etichetta": "Basket, pallavolo, tornei, competizioni e manifestazioni spo",
-     "testo": "Basket, pallavolo, tornei, competizioni e manifestazioni sportive.",
-     "mostra": true
-    },
-    {
-     "id": "eventi-9",
-     "etichetta": "Basket",
-     "testo": "Basket",
-     "mostra": true
-    },
-    {
-     "id": "eventi-10",
-     "etichetta": "Pallavolo",
-     "testo": "Pallavolo",
-     "mostra": true
-    },
-    {
-     "id": "eventi-11",
-     "etichetta": "Tornei e competizioni",
-     "testo": "Tornei e competizioni",
-     "mostra": true
-    },
-    {
-     "id": "eventi-12",
-     "etichetta": "Eventi e manifestazioni sportive",
-     "testo": "Eventi e manifestazioni sportive",
-     "mostra": true
-    },
-    {
-     "id": "eventi-13",
-     "etichetta": "Musica e intrattenimento",
-     "testo": "Musica e intrattenimento",
-     "mostra": true
-    },
-    {
-     "id": "eventi-14",
-     "etichetta": "Concerti, live music, DJ set, spettacoli ed eventi culturali",
-     "testo": "Concerti, live music, DJ set, spettacoli ed eventi culturali.",
-     "mostra": true
-    },
-    {
-     "id": "eventi-15",
-     "etichetta": "Concerti",
-     "testo": "Concerti",
-     "mostra": true
-    },
-    {
-     "id": "eventi-16",
-     "etichetta": "Live music",
-     "testo": "Live music",
-     "mostra": true
-    },
-    {
-     "id": "eventi-17",
-     "etichetta": "DJ set",
-     "testo": "DJ set",
-     "mostra": true
-    },
-    {
-     "id": "eventi-18",
-     "etichetta": "Spettacoli",
-     "testo": "Spettacoli",
-     "mostra": true
-    },
-    {
-     "id": "eventi-19",
-     "etichetta": "Eventi culturali",
-     "testo": "Eventi culturali",
-     "mostra": true
-    },
-    {
-     "id": "eventi-20",
-     "etichetta": "Fiere e manifestazioni",
-     "testo": "Fiere e manifestazioni",
-     "mostra": true
-    },
-    {
-     "id": "eventi-21",
-     "etichetta": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
-     "testo": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
-     "mostra": true
-    },
-    {
-     "id": "eventi-22",
-     "etichetta": "Fiere",
-     "testo": "Fiere",
-     "mostra": true
-    },
-    {
-     "id": "eventi-23",
-     "etichetta": "Esposizioni",
-     "testo": "Esposizioni",
-     "mostra": true
-    },
-    {
-     "id": "eventi-24",
-     "etichetta": "Mostre",
-     "testo": "Mostre",
-     "mostra": true
-    },
-    {
-     "id": "eventi-25",
-     "etichetta": "Manifestazioni pubbliche",
-     "testo": "Manifestazioni pubbliche",
-     "mostra": true
-    },
-    {
-     "id": "eventi-26",
-     "etichetta": "Business e aziende",
-     "testo": "Business e aziende",
-     "mostra": true
-    },
-    {
-     "id": "eventi-27",
-     "etichetta": "Convention, conferenze, presentazioni, eventi aziendali e in",
-     "testo": "Convention, conferenze, presentazioni, eventi aziendali e iniziative promozionali.",
-     "mostra": true
-    },
-    {
-     "id": "eventi-28",
-     "etichetta": "Convention",
-     "testo": "Convention",
-     "mostra": true
-    },
-    {
-     "id": "eventi-29",
-     "etichetta": "Conferenze",
-     "testo": "Conferenze",
-     "mostra": true
-    },
-    {
-     "id": "eventi-30",
-     "etichetta": "Presentazioni",
-     "testo": "Presentazioni",
-     "mostra": true
-    },
-    {
-     "id": "eventi-31",
-     "etichetta": "Eventi aziendali",
-     "testo": "Eventi aziendali",
-     "mostra": true
-    },
-    {
-     "id": "eventi-32",
-     "etichetta": "Meeting e iniziative promozionali",
-     "testo": "Meeting e iniziative promozionali",
-     "mostra": true
-    },
-    {
-     "id": "eventi-33",
-     "etichetta": "Le categorie indicano possibili utilizzi della struttura da ",
-     "testo": "Le categorie indicano possibili utilizzi della struttura da valutare caso per caso, non eventi confermati.",
-     "mostra": true
-    }
-   ]
-  },
-  {
-   "pagina": "galleria.html",
-   "nome": "Galleria",
-   "elementi": [
-    {
-     "id": "galleria-1",
-     "etichetta": "Immagini e tavole",
-     "testo": "Immagini e tavole",
-     "mostra": true
-    },
-    {
-     "id": "galleria-2",
-     "etichetta": "Ogni contenuto indica se è una fotografia reale, un render o",
-     "testo": "Ogni contenuto indica se è una fotografia reale, un render o una tavola tecnica.",
-     "mostra": true
-    },
-    {
-     "id": "galleria-3",
-     "etichetta": "Fotografie reali",
-     "testo": "Fotografie reali",
-     "mostra": true
-    },
-    {
-     "id": "galleria-4",
-     "etichetta": "Le immagini si gestiscono dal pannello admin, sezione Galler",
-     "testo": "Le immagini si gestiscono dal pannello admin, sezione Galleria. Prima di pubblicare una foto verifica permessi e crediti.",
-     "mostra": true
-    },
-    {
-     "id": "galleria-5",
-     "etichetta": "Render",
-     "testo": "Render",
-     "mostra": true
-    },
-    {
-     "id": "galleria-6",
-     "etichetta": "Tavole tecniche",
-     "testo": "Tavole tecniche",
-     "mostra": true
-    },
-    {
-     "id": "galleria-7",
-     "etichetta": "Immagine ",
-     "immagine": "",
-     "mostra": true
-    }
-   ]
-  },
-  {
-   "pagina": "index.html",
-   "nome": "Index",
-   "elementi": [
-    {
-     "id": "index-1",
-     "etichetta": "Non solo sport. Il palco è tuo.",
-     "testo": "Non solo sport. Il palco è tuo.",
-     "mostra": true
-    },
-    {
-     "id": "index-2",
-     "etichetta": "Sport, musica, spettacoli e grandi eventi. Un unico spazio, ",
-     "testo": "Sport, musica, spettacoli e grandi eventi. Un unico spazio, infinite possibilità. Benvenuti al Pala Regina di Cattolica.",
-     "mostra": true
-    },
-    {
-     "id": "index-3",
-     "etichetta": "Un palazzetto che cambia pelle",
-     "testo": "Un palazzetto che cambia pelle",
-     "mostra": true
-    },
-    {
-     "id": "index-4",
-     "etichetta": "Il Pala Regina è pensato come struttura polifunzionale: un c",
-     "testo": "Il Pala Regina è pensato come struttura polifunzionale: un campo da gioco al centro, servizi e spogliatoi, un ampio ingresso per atleti e personale, una grande copertura a volta.",
-     "mostra": true
-    },
-    {
-     "id": "index-5",
-     "etichetta": "Dalle partite ai concerti, dalle fiere alle convention, ogni",
-     "testo": "Dalle partite ai concerti, dalle fiere alle convention, ogni configurazione viene valutata insieme a chi organizza, compatibilmente con le caratteristiche e le autorizzazioni della struttura.",
-     "mostra": true
-    },
-    {
-     "id": "index-6",
-     "etichetta": "Quattro mondi, un solo spazio",
-     "testo": "Quattro mondi, un solo spazio",
-     "mostra": true
-    },
-    {
-     "id": "index-7",
-     "etichetta": "Sport",
-     "testo": "Sport",
-     "mostra": true
-    },
-    {
-     "id": "index-8",
-     "etichetta": "Basket, pallavolo, tornei, competizioni e manifestazioni spo",
-     "testo": "Basket, pallavolo, tornei, competizioni e manifestazioni sportive.",
-     "mostra": true
-    },
-    {
-     "id": "index-9",
-     "etichetta": "Musica e intrattenimento",
-     "testo": "Musica e intrattenimento",
-     "mostra": true
-    },
-    {
-     "id": "index-10",
-     "etichetta": "Concerti, live music, DJ set, spettacoli ed eventi culturali",
-     "testo": "Concerti, live music, DJ set, spettacoli ed eventi culturali.",
-     "mostra": true
-    },
-    {
-     "id": "index-11",
-     "etichetta": "Fiere e manifestazioni",
-     "testo": "Fiere e manifestazioni",
-     "mostra": true
-    },
-    {
-     "id": "index-12",
-     "etichetta": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
-     "testo": "Fiere, esposizioni, mostre e manifestazioni pubbliche.",
-     "mostra": true
-    },
-    {
-     "id": "index-13",
-     "etichetta": "Business e aziende",
-     "testo": "Business e aziende",
-     "mostra": true
-    },
-    {
-     "id": "index-14",
-     "etichetta": "Convention, conferenze, presentazioni, eventi aziendali e in",
-     "testo": "Convention, conferenze, presentazioni, eventi aziendali e iniziative promozionali.",
-     "mostra": true
-    },
-    {
-     "id": "index-15",
-     "etichetta": "Le categorie indicano possibili utilizzi della struttura da ",
-     "testo": "Le categorie indicano possibili utilizzi della struttura da valutare caso per caso, non eventi confermati.",
-     "mostra": true
-    },
-    {
-     "id": "index-16",
-     "etichetta": "Entra prima di arrivare",
-     "testo": "Entra prima di arrivare",
-     "mostra": true
-    },
-    {
-     "id": "index-17",
-     "etichetta": "Cammina nel palazzetto dal browser: dal computer con mouse e",
-     "testo": "Cammina nel palazzetto dal browser: dal computer con mouse e tastiera, dallo smartphone con il joystick. Visita guidata, vista dall'alto, punti informativi.",
-     "mostra": true
-    },
-    {
-     "id": "index-18",
-     "etichetta": "Esplora seminterrato, foyer e zona bar, campo, tribune nord ",
-     "testo": "Esplora seminterrato, foyer e zona bar, campo, tribune nord e sud, scala a chiocciola e piano primo con galleria affacciata sull’area di gioco.",
-     "mostra": true
-    },
-    {
-     "id": "index-19",
-     "etichetta": "Ambienti del palazzetto",
-     "testo": "Ambienti del palazzetto",
-     "mostra": true
-    },
-    {
-     "id": "index-20",
-     "etichetta": "Area di gioco",
-     "testo": "Area di gioco",
-     "mostra": true
-    },
-    {
-     "id": "index-21",
-     "etichetta": "Campo con pavimentazione sportiva in legno e connettivo dedi",
-     "testo": "Campo con pavimentazione sportiva in legno e connettivo dedicato.",
-     "mostra": true
-    },
-    {
-     "id": "index-22",
-     "etichetta": "Ingresso atleti",
-     "testo": "Ingresso atleti",
-     "mostra": true
-    },
-    {
-     "id": "index-23",
-     "etichetta": "Ampio ingresso per atleti e personale sportivo.",
-     "testo": "Ampio ingresso per atleti e personale sportivo.",
-     "mostra": true
-    },
-    {
-     "id": "index-24",
-     "etichetta": "Spogliatoi",
-     "testo": "Spogliatoi",
-     "mostra": true
-    },
-    {
-     "id": "index-25",
-     "etichetta": "Spogliatoi, spogliatoi arbitri, docce e servizi igienici.",
-     "testo": "Spogliatoi, spogliatoi arbitri, docce e servizi igienici.",
-     "mostra": true
-    },
-    {
-     "id": "index-26",
-     "etichetta": "Servizi di supporto",
-     "testo": "Servizi di supporto",
-     "mostra": true
-    },
-    {
-     "id": "index-27",
-     "etichetta": "Primo soccorso, zona interviste, magazzino e locali tecnici.",
-     "testo": "Primo soccorso, zona interviste, magazzino e locali tecnici.",
-     "mostra": true
-    },
-    {
-     "id": "index-28",
-     "etichetta": "Prossimi eventi",
-     "testo": "Prossimi eventi",
-     "mostra": true
-    },
-    {
-     "id": "index-29",
-     "etichetta": "Il calendario è in aggiornamento: gli eventi confermati comp",
-     "testo": "Il calendario è in aggiornamento: gli eventi confermati compariranno qui, con data, orario, organizzatore e collegamento alla biglietteria.",
-     "mostra": true
-    },
-    {
-     "id": "index-30",
-     "etichetta": "Immagini e tavole",
-     "testo": "Immagini e tavole",
-     "mostra": true
-    },
-    {
-     "id": "index-31",
-     "etichetta": "Fotografie reali, render e tavole tecniche, ciascuno con l'i",
-     "testo": "Fotografie reali, render e tavole tecniche, ciascuno con l'indicazione della propria natura.",
-     "mostra": true
-    },
-    {
-     "id": "index-32",
-     "etichetta": "Apri la galleria",
-     "testo": "Apri la galleria",
-     "mostra": true
-    },
-    {
-     "id": "index-33",
-     "etichetta": "Il tuo evento merita un grande palco.",
-     "testo": "Il tuo evento merita un grande palco.",
-     "mostra": true
-    },
-    {
-     "id": "index-34",
-     "etichetta": "Promoter, agenzie di spettacolo, associazioni sportive, azie",
-     "testo": "Promoter, agenzie di spettacolo, associazioni sportive, aziende ed enti: scrivici per verificare la disponibilità.",
-     "mostra": true
-    },
-    {
-     "id": "index-35",
-     "etichetta": "Parliamone",
-     "testo": "Parliamone",
-     "mostra": true
-    },
-    {
-     "id": "index-36",
-     "etichetta": "Telefono e WhatsApp: 375 808 9885",
-     "testo": "Telefono e WhatsApp: 375 808 9885",
-     "mostra": true
-    },
-    {
-     "id": "index-37",
-     "etichetta": "Scrivici su WhatsApp Tutti i contatti",
-     "testo": "Scrivici su WhatsApp Tutti i contatti",
-     "mostra": true
-    },
-    {
-     "id": "index-38",
-     "etichetta": "Prossimi eventi",
-     "testo": "Prossimi eventi",
-     "mostra": true
-    },
-    {
-     "id": "index-39",
-     "etichetta": "Immagine ",
-     "immagine": "./assets/img/simbolo-occhi-pala-regina.png",
-     "mostra": true
-    },
-    {
-     "id": "index-40",
-     "etichetta": "Immagine Pianta del piano seminterrato del palazzetto, tavola tecnica",
-     "immagine": "./assets/img/tavola-pianta-seminterrato.jpg",
-     "mostra": true
-    }
-   ]
-  },
-  {
-   "pagina": "la-struttura.html",
-   "nome": "La Struttura",
-   "elementi": [
-    {
-     "id": "la-struttura-1",
-     "etichetta": "Una grande sala, molte configurazioni",
-     "testo": "Una grande sala, molte configurazioni",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-2",
-     "etichetta": "Campo, tribune, foyer, galleria e servizi: una struttura pen",
-     "testo": "Campo, tribune, foyer, galleria e servizi: una struttura pensata per sport, spettacoli ed eventi.",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-3",
-     "etichetta": "Pensata per adattarsi",
-     "testo": "Pensata per adattarsi",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-4",
-     "etichetta": "Al centro un campo da gioco con pavimentazione sportiva in l",
-     "testo": "Al centro un campo da gioco con pavimentazione sportiva in legno, sotto una copertura a volta con travi lignee. Attorno, un ingresso per atleti e personale, un connettivo che porta all'area di gioco e i locali di servizio.",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-5",
-     "etichetta": "Le possibili configurazioni per eventi e spettacoli vengono ",
-     "testo": "Le possibili configurazioni per eventi e spettacoli vengono studiate con l'organizzatore. Ogni allestimento è soggetto a verifica delle caratteristiche tecniche e delle autorizzazioni.",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-6",
-     "etichetta": "La struttura in sintesi",
-     "testo": "La struttura in sintesi",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-7",
-     "etichetta": "Pianta e sezioni",
-     "testo": "Pianta e sezioni",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-8",
-     "etichetta": "Documenti tecnici del progetto di riqualificazione. Pubblica",
-     "testo": "Documenti tecnici del progetto di riqualificazione. Pubblicazione da autorizzare con il Comune di Cattolica.",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-9",
-     "etichetta": "Esplora in 3D Spazi e servizi",
-     "testo": "Esplora in 3D Spazi e servizi",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-10",
-     "etichetta": "Immagine Pianta del piano seminterrato",
-     "immagine": "./assets/img/tavola-pianta-seminterrato.jpg",
-     "mostra": true
-    },
-    {
-     "id": "la-struttura-11",
-     "etichetta": "Immagine Sezioni longitudinale e trasversali",
-     "immagine": "./assets/img/tavola-sezioni.jpg",
-     "mostra": true
-    }
-   ]
-  },
-  {
-   "pagina": "organizza-il-tuo-evento.html",
-   "nome": "Organizza Il Tuo Evento",
-   "elementi": [
-    {
-     "id": "organizza-il-tuo-evento-1",
-     "etichetta": "Il tuo evento merita un grande palco.",
-     "testo": "Il tuo evento merita un grande palco.",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-2",
-     "etichetta": "Per promoter, agenzie di spettacolo, associazioni sportive, ",
-     "testo": "Per promoter, agenzie di spettacolo, associazioni sportive, organizzatori di fiere, aziende ed enti.",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-3",
-     "etichetta": "Dalla richiesta alla verifica",
-     "testo": "Dalla richiesta alla verifica",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-4",
-     "etichetta": "Il Pala Regina può essere valutato per diversi tipi di alles",
-     "testo": "Il Pala Regina può essere valutato per diversi tipi di allestimento, compatibilmente con le caratteristiche e le autorizzazioni della struttura.",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-5",
-     "etichetta": "Descrivi il tuo evento con il modulo.",
-     "testo": "Descrivi il tuo evento con il modulo.",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-6",
-     "etichetta": "Verifichiamo la disponibilità delle date e la fattibilità de",
-     "testo": "Verifichiamo la disponibilità delle date e la fattibilità dell'allestimento.",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-7",
-     "etichetta": "Ti ricontattiamo: nessuna prenotazione è confermata automati",
-     "testo": "Ti ricontattiamo: nessuna prenotazione è confermata automaticamente.",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-8",
-     "etichetta": "A chi si rivolge: organizzatori di concerti, agenzie di spet",
-     "testo": "A chi si rivolge: organizzatori di concerti, agenzie di spettacolo, associazioni sportive, organizzatori di fiere, aziende, enti e associazioni, promoter di manifestazioni.",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-9",
-     "etichetta": "Per un contatto diretto: 375 808 9885 (telefono e WhatsApp).",
-     "testo": "Per un contatto diretto: 375 808 9885 (telefono e WhatsApp).",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-10",
-     "etichetta": "Non compilare",
-     "testo": "Non compilare",
-     "mostra": true
-    },
-    {
-     "id": "organizza-il-tuo-evento-11",
-     "etichetta": "La richiesta non è una prenotazione: la disponibilità viene ",
-     "testo": "La richiesta non è una prenotazione: la disponibilità viene verificata prima di qualsiasi conferma. Premendo Invia la richiesta arriva via email a weareeventscattolica@gmail.com.",
-     "mostra": true
-    }
-   ]
-  },
-  {
-   "pagina": "privacy.html",
-   "nome": "Privacy",
-   "elementi": [
-    {
-     "id": "privacy-1",
-     "etichetta": "In fase di redazione",
-     "testo": "In fase di redazione",
-     "mostra": true
-    },
-    {
-     "id": "privacy-2",
-     "etichetta": "Questa pagina non è un testo legale.",
-     "testo": "Questa pagina non è un testo legale.",
-     "mostra": true
-    },
-    {
-     "id": "privacy-3",
-     "etichetta": "Testo da completare. L'informativa privacy e la cookie polic",
-     "testo": "Testo da completare. L'informativa privacy e la cookie policy vanno redatte con i dati verificati del titolare del trattamento e riviste da un professionista prima della pubblicazione.",
-     "mostra": true
-    },
-    {
-     "id": "privacy-4",
-     "etichetta": "Dati necessari",
-     "testo": "Dati necessari",
-     "mostra": true
-    },
-    {
-     "id": "privacy-5",
-     "etichetta": "Denominazione e dati di contatto del titolare del trattament",
-     "testo": "Denominazione e dati di contatto del titolare del trattamento",
-     "mostra": true
-    },
-    {
-     "id": "privacy-6",
-     "etichetta": "Indirizzo email di contatto per la privacy",
-     "testo": "Indirizzo email di contatto per la privacy",
-     "mostra": true
-    },
-    {
-     "id": "privacy-7",
-     "etichetta": "Finalità e basi giuridiche (risposta alle richieste, gestion",
-     "testo": "Finalità e basi giuridiche (risposta alle richieste, gestione eventi)",
-     "mostra": true
-    },
-    {
-     "id": "privacy-8",
-     "etichetta": "Tempi di conservazione delle richieste",
-     "testo": "Tempi di conservazione delle richieste",
-     "mostra": true
-    },
-    {
-     "id": "privacy-9",
-     "etichetta": "Eventuali servizi di terze parti (mappe, video, statistiche,",
-     "testo": "Eventuali servizi di terze parti (mappe, video, statistiche, WhatsApp)",
-     "mostra": true
-    },
-    {
-     "id": "privacy-10",
-     "etichetta": "Note tecniche dell'anteprima: il sito non usa cookie di prof",
-     "testo": "Note tecniche dell'anteprima: il sito non usa cookie di profilazione né strumenti di statistica. La pagina Visita 3D carica la libreria Three.js da una rete di distribuzione esterna (jsDelivr); sul sito definitivo conviene ospitarla in locale.",
-     "mostra": true
-    }
-   ]
-  },
-  {
-   "pagina": "spazi-e-servizi.html",
-   "nome": "Spazi E Servizi",
-   "elementi": [
-    {
-     "id": "spazi-e-servizi-1",
-     "etichetta": "Gli ambienti del palazzetto",
-     "testo": "Gli ambienti del palazzetto",
-     "mostra": true
-    },
-    {
-     "id": "spazi-e-servizi-2",
-     "etichetta": "Campo, tribune, foyer, spogliatoi e servizi: scopri gli ambi",
-     "testo": "Campo, tribune, foyer, spogliatoi e servizi: scopri gli ambienti del Pala Regina, livello per livello.",
-     "mostra": true
-    },
-    {
-     "id": "spazi-e-servizi-3",
-     "etichetta": "Esplora gli ambienti in 3D",
-     "testo": "Esplora gli ambienti in 3D",
-     "mostra": true
-    }
-   ]
-  },
-  {
-   "pagina": "visita-3d.html",
-   "nome": "Visita 3D",
-   "elementi": [
-    {
-     "id": "visita-3d-1",
-     "etichetta": "Entra nel Pala Regina",
-     "testo": "Entra nel Pala Regina",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-2",
-     "etichetta": "Gira intorno alla struttura dal tuo browser e guarda i tre l",
-     "testo": "Gira intorno alla struttura dal tuo browser e guarda i tre livelli: piano terra con zona bar e riunioni, piano sopra e piano sotto con gli spogliatoi, campo e tribune.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-3",
-     "etichetta": "Il tour 3D richiede JavaScript. Consulta le tavole qui sotto",
-     "testo": "Il tour 3D richiede JavaScript. Consulta le tavole qui sotto.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-4",
-     "etichetta": "Palazzetto dello Sport di Cattolica",
-     "testo": "Palazzetto dello Sport di Cattolica",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-5",
-     "etichetta": "Corpo ovale a ovest · campo ribassato a est · ricostruzione ",
-     "testo": "Corpo ovale a ovest · campo ribassato a est · ricostruzione dai video, quote dalle planimetrie as-built",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-6",
-     "etichetta": "Quote dei livelli",
-     "testo": "Quote dei livelli",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-7",
-     "etichetta": "Seminterrato — mega spazio, porte spogliatoi chiuse",
-     "testo": "Seminterrato — mega spazio, porte spogliatoi chiuse",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-8",
-     "etichetta": "−3,40 m",
-     "testo": "−3,40 m",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-9",
-     "etichetta": "Campo da gioco (ribassato)",
-     "testo": "Campo da gioco (ribassato)",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-10",
-     "etichetta": "−2,22 m",
-     "testo": "−2,22 m",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-11",
-     "etichetta": "Distribuzione / base tribune",
-     "testo": "Distribuzione / base tribune",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-12",
-     "etichetta": "−1,80 m",
-     "testo": "−1,80 m",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-13",
-     "etichetta": "Ingresso pubblico",
-     "testo": "Ingresso pubblico",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-14",
-     "etichetta": "0,00 m",
-     "testo": "0,00 m",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-15",
-     "etichetta": "Foyer / area ristoro",
-     "testo": "Foyer / area ristoro",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-16",
-     "etichetta": "+0,70 m",
-     "testo": "+0,70 m",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-17",
-     "etichetta": "Piano primo — due porte spogliatoi chiuse",
-     "testo": "Piano primo — due porte spogliatoi chiuse",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-18",
-     "etichetta": "+5,20 m",
-     "testo": "+5,20 m",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-19",
-     "etichetta": "Copertura corpo ovale",
-     "testo": "Copertura corpo ovale",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-20",
-     "etichetta": "+9,22 m",
-     "testo": "+9,22 m",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-21",
-     "etichetta": "Percorsi: ingresso pubblico → rampa → foyer; guardando il ca",
-     "testo": "Percorsi: ingresso pubblico → rampa → foyer; guardando il campo la scala a chiocciola parte a sinistra ed è l'unico accesso in camminata al piano primo; ascensore dopo il piccolissimo corridoio lato galleria curva. A sinistra una breve scala scende al pianerottolo e poi si gira verso il campo; a destra una scala scende al mega spazio seminterrato con porte spogliatoi chiuse; dall'altra parte si risale alla zona bar/foyer. Tribune solo sui lati lunghi nord e sud.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-22",
-     "etichetta": "Modello schematico in metri (ingombro ≈ 64 × 37,5 m), non un",
-     "testo": "Modello schematico in metri (ingombro ≈ 64 × 37,5 m), non un rilievo esecutivo.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-23",
-     "etichetta": "Cosa stai vedendo",
-     "testo": "Cosa stai vedendo",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-24",
-     "etichetta": "Il modello mostra tre livelli: piano sotto con gli spogliato",
-     "testo": "Il modello mostra tre livelli: piano sotto con gli spogliatoi, piano terra con zona bar e riunioni, campo ribassato e tribune nord/sud, piano sopra con gli spogliatoi e vista sul campo. Usa i pulsanti dei livelli per vedere dentro piano per piano.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-25",
-     "etichetta": "Trascina per girare intorno alla struttura e zooma per avvic",
-     "testo": "Trascina per girare intorno alla struttura e zooma per avvicinarti a scale, ascensore e collegamenti.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-26",
-     "etichetta": "Cosa puoi esplorare",
-     "testo": "Cosa puoi esplorare",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-27",
-     "etichetta": "Campo in legno con tracciature basket e rete da pallavolo.",
-     "testo": "Campo in legno con tracciature basket e rete da pallavolo.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-28",
-     "etichetta": "Tribune nord e sud con vetrate alle spalle.",
-     "testo": "Tribune nord e sud con vetrate alle spalle.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-29",
-     "etichetta": "Foyer ovale, zona bar, gradoni e colonne a imbuto.",
-     "testo": "Foyer ovale, zona bar, gradoni e colonne a imbuto.",
-     "mostra": true
-    },
-    {
-     "id": "visita-3d-30",
-     "etichetta": "Scala a chiocciola, galleria del piano primo e spogliatoi.",
-     "testo": "Scala a chiocciola, galleria del piano primo e spogliatoi.",
-     "mostra": true
-    }
-   ]
-  }
- ]
+  ]
 }
