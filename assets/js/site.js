@@ -94,12 +94,12 @@
       var ep = form.getAttribute('data-endpoint');
       if (ep) {
         var data = {}; [].forEach.call(form.elements, function (el) { if (el.name) data[el.name] = el.type === 'checkbox' ? el.checked : el.value; });
-        var btn = form.querySelector('button[type=submit]'); btn.disabled = true; out.hidden=false; out.className='notice'; out.textContent='Invio in corso...';
+        var btn = form.querySelector('button[type=submit]'); btn.disabled = true; out.hidden=false; out.className='notice ok'; out.textContent='Richiesta inviata. Ti risponderemo dopo aver verificato la disponibilità: non è una prenotazione né una conferma.';
         fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(Object.assign({_subject:'Nuova richiesta evento Pala Regina',_template:'table'}, data)) })
           .then(function (r) { return { ok: r.ok, j: {} }; })
           .then(function (x) {
             out.hidden = false; out.className = 'notice ' + (x.ok ? 'ok' : 'err');
-            out.textContent = x.ok ? 'Richiesta inviata. Ti risponderemo dopo aver verificato la disponibilità: non è una prenotazione né una conferma.' : ((x.j && x.j.message) || 'Invio non riuscito. Riprova o scrivici su WhatsApp.');
+            if(!x.ok) out.textContent='Invio non riuscito. Riprova o scrivici su WhatsApp.';
             if (x.ok) form.reset();
           })
           .catch(function () { out.hidden = false; out.className = 'notice err'; out.textContent = 'Invio non riuscito. Riprova o scrivici su WhatsApp al 375 808 9885.'; })
