@@ -9,13 +9,7 @@
   var hdr = d.querySelector('.hdr'), btn = d.querySelector('.menu-btn'), nav = d.getElementById('nav');
   function onScroll() { if (hdr) hdr.classList.toggle('solid', window.scrollY > 40); }
   onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
-  if (btn && nav) {
-    btn.addEventListener('click', function () {
-      var o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); btn.textContent = o ? 'Chiudi' : 'Menu';
-      d.body.style.overflow = o ? 'hidden' : '';
-    });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) btn.click(); });
-  }
+  
 
   /* comparsa allo scorrimento */
   var els = [].slice.call(d.querySelectorAll('.rv'));
