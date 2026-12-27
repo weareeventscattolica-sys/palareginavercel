@@ -368,8 +368,8 @@
 
   /* Solo grandi scritte. */
   bigLabel('PIANO TERRA · ZONA BAR E RIUNIONI', -34, 4.4, 0);
-  bigLabel('PIANO SOPRA · SPOGLIATOI', -36, 10.2, 0);
-  bigLabel('PIANO SOTTO · SPOGLIATOI', -34, -0.9, 0);
+  bigLabel('PIANO PRIMO · SPOGLIATOI', -36, 10.2, 0);
+  bigLabel('PIANO INTERRATO · SPOGLIATOI', -34, -0.9, 0);
   bigLabel('CAMPO E TRIBUNE', 2, 8.4, 0);
 
   /* Orbita: trascina per girare, rotella/pizzica per zoom, tasto destro per spostare. */
