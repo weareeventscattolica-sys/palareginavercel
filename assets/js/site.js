@@ -90,12 +90,11 @@
     };
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (form.sito_web && form.sito_web.value) return;
       if (!form.checkValidity()) { form.reportValidity(); return; }
       var ep = form.getAttribute('data-endpoint');
       if (ep) {
         var data = {}; [].forEach.call(form.elements, function (el) { if (el.name) data[el.name] = el.type === 'checkbox' ? el.checked : el.value; });
-        var btn = form.querySelector('button[type=submit]'); btn.disabled = true;
+        var btn = form.querySelector('button[type=submit]'); btn.disabled = true; out.hidden=false; out.className='notice'; out.textContent='Invio in corso...';
         fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(Object.assign({_subject:'Nuova richiesta evento Pala Regina',_template:'table'}, data)) })
           .then(function (r) { return { ok: r.ok, j: {} }; })
           .then(function (x) {
