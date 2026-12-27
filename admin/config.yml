@@ -1,8 +1,8 @@
 backend:
   name: github
-  repo: weareeventscattolica-sys/palaregina
+  repo: weareeventscattolica-sys/palareginavercel
   branch: main
-  base_url: https://palareginasitoweb.vercel.app
+  base_url: https://palareginavercel.vercel.app
   auth_endpoint: api/auth
 media_folder: "assets/img/eventi"
 public_folder: "/assets/img/eventi"
