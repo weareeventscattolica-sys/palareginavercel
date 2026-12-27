@@ -4,5 +4,11 @@ export default async function handler(req,res){
  const j=await r.json();
  const msg=j.access_token?`authorization:github:success:${JSON.stringify({token:j.access_token,provider:'github'})}`:`authorization:github:error:${JSON.stringify(j)}`;
  res.setHeader('Content-Type','text/html');
- res.end(`<script>window.opener.postMessage(${JSON.stringify(msg)},'*');window.close();</script>`);
+ res.end(`<script>
+ (function(){
+  function receive(e){ window.opener.postMessage(${JSON.stringify(msg)}, e.origin); }
+  window.addEventListener('message', receive, false);
+  window.opener.postMessage('authorizing:github','*');
+ })();
+ </script>`);
 }
